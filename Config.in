@@ -1,0 +1,8 @@
+################################################################################
+#
+# Config.in for raspberrypi3_basic external tree
+# Add any custom package menu items here.
+#
+################################################################################
+
+# This file is intentionally left empty; add custom packages as needed.

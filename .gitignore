@@ -1,0 +1,13 @@
+# Buildroot output (if building inside this tree)
+output/
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+
+# WiFi configuration file (contains sensitive information)
+wpa_supplicant-wlan0.conf
